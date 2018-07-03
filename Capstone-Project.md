@@ -1,6 +1,10 @@
-##Is it possible to classify tweets without verbal language?
+## Is it possible to classify tweets without verbal language?
 
-**Tweet classification by non-verbal language**
+### Tweet classification by non-verbal language
+
+***
+
+
 In this project we aim to identify non-verbal parameters that could be used by a tweet classificator in order to determine the tweet sentiment (positive, negative or neutral) without considering the actual verbal language of the tweet text.
 
 In order to obtain that, we will use a tweet dataset including Spanish tweets from users mentioning 5 airline companies.
