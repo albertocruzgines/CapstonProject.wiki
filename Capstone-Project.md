@@ -1,5 +1,4 @@
 ## Is it possible to classify tweets without verbal language?
-
 ### Tweet classification by non-verbal language
 
 ***
